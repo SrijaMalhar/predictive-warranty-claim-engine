@@ -1,0 +1,29 @@
+# Java / Maven
+target/
+*.class
+*.log
+*.iml
+.classpath
+.project
+.settings/
+
+# Spring / H2
+*.h2.db
+*.mv.db
+
+# Node / React
+node_modules/
+dist/
+.vite/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
